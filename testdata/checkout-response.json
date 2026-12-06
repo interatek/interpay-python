@@ -1,0 +1,28 @@
+{
+  "amount": 125000,
+  "checkout_point": null,
+  "currency": "VES",
+  "description": "",
+  "expires_at": 1800000900,
+  "id": "pi_fixture00000000000000000",
+  "livemode": false,
+  "merchant": {
+    "embed_origins": [],
+    "legal_name": "Restaurante Demo C.A.",
+    "logo": null,
+    "name": "Restaurante Demo",
+    "rif": "J584954547",
+    "verified": true
+  },
+  "object": "checkout",
+  "pay_to": {
+    "bank_code": "0172",
+    "holder_name": "",
+    "id_doc_number": "123456789",
+    "id_doc_type": "J",
+    "phone": "04141234567"
+  },
+  "return_url": null,
+  "seller": null,
+  "status": "open"
+}

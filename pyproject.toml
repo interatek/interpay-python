@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interpay"
+version = "0.1.0"
+description = "SDK oficial de Inter-Pay para Python: cobros con Pago Móvil para comercios venezolanos (Django, Flask, FastAPI). Sin dependencias."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Interatek Digitales, C.A.", email = "support@interatek.com" }]
+requires-python = ">=3.9"
+keywords = ["inter-pay", "pago movil", "venezuela", "payments"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Development Status :: 4 - Beta",
+]
+
+[project.urls]
+Homepage = "https://interpay.interatek.com/docs"
+Source = "https://github.com/interatek/interpay-python"
+Issues = "https://github.com/interatek/interpay-python/issues"
+
+[tool.setuptools]
+packages = ["interpay"]
+
+[tool.setuptools.package-data]
+interpay = ["py.typed"]

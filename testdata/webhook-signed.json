@@ -1,0 +1,6 @@
+{
+  "body": "{\"id\":\"evt_fixture\",\"object\":\"event\",\"type\":\"payment_intent.paid\",\"livemode\":false,\"created\":1800000000,\"data\":{\"object\":{\"id\":\"pi_fixture\",\"object\":\"payment_intent\",\"status\":\"paid\",\"amount\":125001,\"description\":\"Café Ñandú\"}}}",
+  "header": "t=1800000000,v1=b91a0042c316b0c27ebf8b902976205e2c183836753ad266ea6fc845decd8295",
+  "secret": "whsec_fixture_secret_123",
+  "timestamp": 1800000000
+}

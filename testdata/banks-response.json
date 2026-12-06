@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "allied": true,
+      "android_package": "com.bancamiga.app",
+      "android_tray": true,
+      "app_link": "https://pagar.bancamiga.example/inter-pay",
+      "code": "0172",
+      "ios_scheme": "bancamiga",
+      "name": "Bancamiga",
+      "sandbox": false
+    },
+    {
+      "allied": true,
+      "android_package": null,
+      "android_tray": false,
+      "app_link": "https://pagar.bdv.example/inter-pay",
+      "code": "0102",
+      "ios_scheme": null,
+      "name": "Banco de Venezuela",
+      "sandbox": false
+    }
+  ],
+  "object": "list"
+}
