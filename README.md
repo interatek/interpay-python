@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://pypi.org/project/interpay/"><img src="https://img.shields.io/pypi/v/interpay?color=1F74C9&label=PyPI" alt="Versión en PyPI"></a>
   <a href="https://github.com/interatek/interpay-python/actions/workflows/ci.yml"><img src="https://github.com/interatek/interpay-python/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/Python-3.9%2B-0B2F5C" alt="Python 3.9+">
   <img src="https://img.shields.io/badge/dependencias-ninguna-1F9E96" alt="Sin dependencias">
